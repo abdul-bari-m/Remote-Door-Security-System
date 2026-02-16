@@ -34,7 +34,7 @@ Available commands:
 
 ## Hardware Setup
 
-![Hardware Setup](hardware_setup.png)
+![Hardware Setup](images/hardware_setup.png)
 
 The image above shows the complete hardware setup of the project.
 
@@ -52,7 +52,7 @@ This setup forms the physical part of the IoT system.
 
 ## Telegram Bot Interface
 
-![Telegram Bot Interface](telegram_interface.png)
+![Telegram Bot Interface](images/telegram_interface.png)
 
 This image shows how the system interacts with the user through Telegram.
 
@@ -128,5 +128,12 @@ In the future, this system can be expanded with:
 The Remote Door Security System shows how IoT can be used to build practical and meaningful security solutions using affordable hardware.
 
 This project marks the beginning of my journey into the world of IoT and connected systems.
+
+---
+
+## Author
+
+**Abdul Bari**
+IoT & Embedded Developer
 
 ---
